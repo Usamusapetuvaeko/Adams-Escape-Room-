@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF - 8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Escape Room</title>
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+
+<body>
+  <h1>My Escape Room</h1>
+  <div id="timer-box"></div>
+  <p>Welcome <span color='red'>Adam</span> here is ur first page</p>
+  <img id="room-image" src="babin.jpg" alt="The clasroom where the escape room begins" width="300"/>
+  <ol>
+      <li>Check the desk.</li>
+      <l1>Examine the whiteboard.</l1>
+      <li>Search the bookshelf</li>
+      <li>Decode the hidden message</li>
+      <li> Open the locked door <l1>
+      <li class="clue"> A note under the desk</li>
+      <li class="clue"> Numbers on the board</li>
+  </ol>
+ 
+  <h2>Story so far</h2>
+  <h2>Your Objective </h2>
+  <input id="door-code" placeholder="Enter 4-digit code">
+  <button id="submit-code">unlock</button>
+  <p id="code-result"></p>
+  <img src="babin.jpg" width="800" />
+
+
+  <h2>locked Objective</h2>
+  <table id="locked-objective"> 
+    <tr>
+      <td>Door</td>
+      <td>Locked</td>
+      </td>Needs a 4-digit code</td>
+    </tr>
+    <tr>
+      <td> Desk Drawer</td>
+      <td> jamed</td>
+      <td>Might open with levarge</td>
+    </tr>
+    <tr>
+      <td>
+        Cabinet
+         <p id="secret-message" style="display:none; font-weight:bold;"></p>
+      </td>
+     
+      <td>Locked</td>
+      <td>Key Could be hidden near by</td>
+    </tr>
+  </table>
+   <script src="script.js" ></script>
+</body>
+
+</html>
+
+
+
+
+
